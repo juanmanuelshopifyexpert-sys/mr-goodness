@@ -1084,7 +1084,7 @@ function handleSubmit(e){
     'Message: ' + message
   );
 
-  if(method==='whatsapp') url='https://wa.me/2349039660420=' + body;
+  if(method==='whatsapp') url='https://wa.me/2349039660420?text=' + body;
   else if(method==='telegram') url='t.me/shopifysupportnavigator'; // <- TELEGRAM LINK
   else if(method==='email') url='mailto:Shopify.mailer.software@gmail.com?subject=Support Request&body=' + body;
 
